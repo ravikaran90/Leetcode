@@ -1,4 +1,4 @@
-import heaps
+import heapq
 
 class Solution:
   def heaps(self,n):
