@@ -1,4 +1,4 @@
-import heapify
+import heapq
 
 def heaps(arr):
   heapify
