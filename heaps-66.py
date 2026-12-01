@@ -1,6 +1,10 @@
 import heapify
 
-def heaps():
+def heaps(n):
+    heapq.heapify(n)
+    print("Min Heap:",n)
+    heapq._heapify_max(n)
+    print("Max Heap:",n)
 
 def main():
     heaps(n)
