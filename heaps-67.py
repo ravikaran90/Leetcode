@@ -1,3 +1,5 @@
+import heapq 
+
 def heaps(n):
 
 def main():
