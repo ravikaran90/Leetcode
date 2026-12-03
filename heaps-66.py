@@ -1,7 +1,7 @@
 import heapify
 
 class HeapOperations:
-    def heaps(n):
+    def min_max_heap(n):
         heapq.heapify(n)
         print("Min Heap:",n)
         heapq._heapify_max(n)
@@ -10,7 +10,7 @@ class HeapOperations:
 def main():
     n=[9,6,43,89,80,23,5,2,135]
     a=HeapOperations()
-    a.heaps(n)
+    a.min_max_heap(n)
 
 if __name__=="__main__":
     main()
