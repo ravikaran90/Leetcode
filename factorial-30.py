@@ -6,8 +6,8 @@ class fact:
       return n*factorial(n-1)
 
 def main():
-  obj=fact()
-  res=obj.factorial(15)
+  a=fact()
+  res=a.factorial(15)
   print("Result:",res)
 
 if __name__=="__main__":
