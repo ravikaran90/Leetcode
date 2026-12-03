@@ -3,7 +3,7 @@ import threading
 
 def get_data(url):
     parameters={"name":"Ravi"}
-    try:
+    try:a
         resp=requests.get(url,params=parameters,timout=10)
         resp.raise_for_status()
     except requests.exceptions.Timeout:
