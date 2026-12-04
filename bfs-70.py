@@ -1,5 +1,10 @@
 from collections import Counter
 
+class Node:
+  def __init__(self.left,self.right)
+      self.left=left
+      self.right=right
+
 def bfs():
   res=[]
   q=deque([root])
