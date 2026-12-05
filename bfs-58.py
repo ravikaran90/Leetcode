@@ -1,4 +1,4 @@
-def bfs():
+def bfs(root):
 
 def main():
     root=Node(20)
