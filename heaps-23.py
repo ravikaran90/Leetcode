@@ -5,5 +5,5 @@ class Solution:
 def main():
   res=heaps(n)
 
-if __name__==__main__:
+if __name__=="__main__":
   main()
