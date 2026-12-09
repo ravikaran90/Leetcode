@@ -6,6 +6,8 @@ class Node:
 
 class Solution:
     def bfs(self,root):
+        if root is None:
+            return
 
 def main():
     obj=Node()
