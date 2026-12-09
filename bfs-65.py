@@ -8,6 +8,7 @@ def bfs(root):
   res=[]
 
 def main():
+  root=Node(25)
   res=bfs(root)
   print("BFS:",res)
 
