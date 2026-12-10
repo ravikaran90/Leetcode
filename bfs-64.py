@@ -9,6 +9,9 @@ def bfs(root):
   
 
 def main():
+  root=Node50)
+  root.left=Node(55)
+  root.right=Node(25)
   res=bfs(root)
   print("BFS:",res)
 
