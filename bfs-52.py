@@ -5,7 +5,9 @@ class Node:
     self.right=right
 
 
-def bfs(root)
+def bfs(root):
+
+def main():
 
 if __name__=="__main__":
     main()
