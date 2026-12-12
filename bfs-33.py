@@ -12,5 +12,5 @@ def main():
   obj=Solution()
   res=obj.bfs(root)
 
-if __name__==__main__:
+if __name__=="__main__":
   main()
