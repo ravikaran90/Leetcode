@@ -8,10 +8,11 @@ def bfs(root):
   res=[]
 
 def main():
-  res=bfs(root)
-  print("Result:",res)
-  
-
+    root = Node(56)
+    root.left=Node(35)
+    root.right=Node(45)
+    res=bfs(root)
+    print("Result:",res)
 
 if __name__=="__main__":
 main()
