@@ -16,5 +16,5 @@ def main():
   res=binary_search(nums)
   print("Sorted:",res)
 
-if __name__==__main__:
+if __name__=="__main__":
   main()
