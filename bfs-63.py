@@ -5,7 +5,8 @@ class Node:
         self.right=right
 
 def bfs(root):
-  res=[]
+    res=[]
+    while (res):
 
 def main():
     root = Node(56)
@@ -15,4 +16,4 @@ def main():
     print("Result:",res)
 
 if __name__=="__main__":
-main()
+    main()
