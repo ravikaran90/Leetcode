@@ -1,1 +1,1 @@
-
+def binary_search()
