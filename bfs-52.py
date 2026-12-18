@@ -1,3 +1,5 @@
+from collections import deque
+
 class Node:
   def __init__(self,val,left=None,right=No e):
     self.val=val
@@ -6,6 +8,7 @@ class Node:
 
 
 def bfs(root):
+  
 
 def main():
 
