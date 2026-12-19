@@ -8,6 +8,7 @@ class Node:
 
 class Solution:
   def bfs(self,root):
+    res=[]
 
 def main():
   root=Node(60)
