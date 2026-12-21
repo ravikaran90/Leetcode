@@ -3,6 +3,8 @@ class Solution:
 
 def main():
   root= Node(50)
+  root.left=Node(76)
+  root.right=Node(55)
   res=bfs(root)
 
 if __name__=="__main__":
