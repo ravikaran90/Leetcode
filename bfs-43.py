@@ -4,5 +4,5 @@ class Solution:
 def main():
   root=Node(50)
 
-if __name__==__main__:
+if __name__=="__main__":
   main()
