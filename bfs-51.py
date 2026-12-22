@@ -3,7 +3,8 @@ class Node:
     self.val=val
     self.left=left
     self.right=right
-
+def bfs():
+  
 def main():
   obj=Node()
 
