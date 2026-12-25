@@ -10,6 +10,7 @@ class Solution:
 
 def main():
   root=Node(50)
+  root.left=Node(10)
   res=bfs(root)
   print("Result:",res)
 
