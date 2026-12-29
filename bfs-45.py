@@ -22,6 +22,8 @@ class Solution:
     
 def main():
   root=Node(100)
+  root.left=Node(120)
+  root.right=anode(500
   obj=Solution()
   res=obj.bfs(root)
   print("Result:",res)
