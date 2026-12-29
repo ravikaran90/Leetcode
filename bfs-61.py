@@ -22,6 +22,9 @@ def bfs(root):
   return res
 
 def main():
+  root=Node(50)
+  root.left=Node(60)
+  root.right=Node(80)
   res=bfs(root)
   print("BFS:",res)
 
