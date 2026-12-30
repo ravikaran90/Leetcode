@@ -14,6 +14,7 @@ def main():
   root=Node(75)
   root.left=Node(55)
   root.right=Node(23)
+  root.left.left=Node(58)
   res=bfs(root)
 
 if __name__=="__main__":
